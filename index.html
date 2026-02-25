@@ -11,46 +11,60 @@
 </head>
 
 <body class="d-flex flex-column min-vh-100">
+     <a href="#main-content" class="visually-hidden-focusable">Skip to main content</a>
+       <header id="home" class="header bg-dark text-white py-1 sticky-top shadow-sm">
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+      <a href="#" class="navbar-brand fs-4">
+        <strong>TechHub Store</strong>
+      </a>
 
-    <a href="#main-content" class="visually-hidden-focusable">Skip to main content</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
 
-    <header class="header bg-dark text-white py-3 sticky-top shadow-sm">
-        <div class="container container-navbar">
-            <div class="row align-items-center">
-                <div class="col col-logo col-md-3">
-                    <a href="#" class="brand-logo text-white text-decoration-none fs-4">
-                        <strong>TechHub Store</strong>
-                    </a>
-                </div>
-                <div class="col col-nav col-md-6 d-none d-md-block">
-                    <nav class="navigation">
-                        <ul class="nav-menu list-unstyled d-flex justify-content-center gap-4 mb-0">
-                            <li><a href="#" class="text-white text-decoration-none link-light">Home</a></li>
-                            <li><a href="#" class="text-white text-decoration-none link-light">Products</a></li>
-                            <li><a href="#" class="text-white text-decoration-none link-light">Categories</a></li>
-                            <li><a href="#" class="text-white text-decoration-none link-light">About</a></li>
-                            <li><a href="#" class="text-white text-decoration-none link-light">Contact</a></li>
-                        </ul>
-                    </nav>
-                </div>
-                <div class="col col-md-3">
-                    <div class="header-tools d-flex align-items-center justify-content-end gap-3">
-                        <form class="search-form d-none d-lg-block">
-                            <input type="search" placeholder="Search..." class="search-input form-control form-control-sm">
-                        </form>
-                        <a href="#" class="cart-icon text-white text-decoration-none position-relative">
-                            🛒 <span class="badge bg-danger rounded-pill position-absolute top-0 start-100 translate-middle">0</span>
-                        </a>
-                        <a href="#" class="user-icon text-white text-decoration-none text-nowrap">👤 Login</a>
-                    </div>
-                </div>
-            </div>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" href="#">Home</a>
+          </li>
+           <li class="nav-item">
+            <a class="nav-link" href="#categories-section">Categories</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#product-card">Products</a>
+          </li>
+           <li class="nav-item">
+            <a class="nav-link" href="#newsletter-section">Subscribe</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#footer-info">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#footer-info">Contact</a>
+          </li>
+        </ul>
+
+        <div class="d-flex align-items-center">
+          <form class="d-flex me-3">
+            <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+            <button class="btn btn-outline-primary" type="submit">Search</button>
+          </form>
+
+          <a href="#" class="cart-icon text-white text-decoration-none position-relative me-3">
+            🛒 <span class="badge bg-danger rounded-pill position-absolute top-0 start-100 translate-middle">1</span>
+          </a>
+
+          <a href="#" class="user-icon text-white text-decoration-none text-nowrap ms-2">
+            👤 Login
+          </a>
         </div>
-    </header>
-
+      </div>
+    </div>
+  </nav>
+</header>
     <main id="main-content">
-
-        <section id="hero-section" class="hero bg-primary text-white py-5 text-center mb-5" style="background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1920&q=80'); background-size: cover; background-position: center;">
+        <section id="hero-section" class="hero bg-primary text-white py-5 text-center mb-5" style="background-image: linear-gradient(rgba(216, 185, 185, 0.6), rgba(10, 13, 138, 0.6)), url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1920&q=80'); background-size: cover; background-position: center;">
             <div class="container">
                 <div class="hero-content py-5">
                     <h1 class="hero-title display-4 fw-bold">Welcome to TechHub Store</h1>
@@ -60,9 +74,9 @@
             </div>
         </section>
 
-        <section id="categories-section" class="mb-5">
+        <section class="mb-5 bg-">
             <div class="container">
-                <h2 class="section-title text-center mb-4 fw-bold">Shop by Category</h2>
+                <h2  id="categories-section"  class="section-title text-center mb-4 fw-bold">Shop by Category</h2>
                 <div class="category-grid row row-cols-2 row-cols-md-3 row-cols-lg-6 g-3 text-center">
                     <div class="category-item col">
                         <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=200&h=200&q=80" alt="Laptops" class="rounded-circle img-fluid mb-2 border border-3 border-light shadow-sm" style="width: 100px; height: 100px; object-fit: cover;">
@@ -92,12 +106,12 @@
             </div>
         </section>
 
-        <section id="featured-products" class="mb-5 bg-light py-5">
+        <section class="mb-5 bg-light py-5">
             <div class="container">
-                <h2 class="section-title text-center mb-5 fw-bold">Featured Products</h2>
+                <h2 id="product-card" class="section-title text-center mb-5 fw-bold">Featured Products</h2>
                 <div class="product-grid row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
 
-                    <div class="col">
+                    <div id="product-card" class="col">
                         <article class="product-card card h-100 border-0 shadow-sm">
                             <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&q=80" alt="Wireless Headphones Pro" class="card-img-top" style="height: 250px; object-fit: cover;">
                             <div class="card-body d-flex flex-column">
